@@ -1,5 +1,5 @@
-Los requisitos de informacion que se necesitan para esta página web son;
+Los requisitos de informacion que se necesitan para esta página web son:
 
-* Información del cliente.
+* RDI-01 Información del cliente.
 
-* Información del Prestador de servicio.
+* RDI-02 Información del Prestador de servicio.
