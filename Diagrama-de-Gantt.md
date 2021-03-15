@@ -1,0 +1,2 @@
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/d121a54cc9bea978fcb3ed5ba23a8612fe542d0b/Camera%20Roll/Diagrama%20de%20Gantt%201.png)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/d121a54cc9bea978fcb3ed5ba23a8612fe542d0b/Camera%20Roll/Diagrama%20de%20Gantt%202.png)
