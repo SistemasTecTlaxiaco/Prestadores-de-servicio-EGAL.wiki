@@ -34,20 +34,28 @@ La estructura está basada principalmente en los requisitos funcionales y no fun
 # OBJETIVOS DE LA ARQUITECTURA
 
 # INTERFAZ GRÁFICA
+
 # DIAGRAMA DE CLASES
 Los diagramas de clases son un tipo de diagrama de estructura porque describen lo que debe estar presente en el sistema que se está modelando, en este caso el diagrama de clase de nuestro proyecto quedo de la siguiente manera:
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/e440d5be022e3330a8302d0e95d89f7c80273653/Diagrama%20de%20clases.png)
 # DIAGRAMA DE SECUENCIA
 El diagrama de secuencia es un tipo de diagrama usado para modelar interacción entre objetos en un sistema según sea su funcionalidad de dicho sistema, en este caso el diagrama de secuencias del proyecto es el siguiente:
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/e440d5be022e3330a8302d0e95d89f7c80273653/Diagrama%20de%20secuencia.png)
 # VISTA DE DATOS (DIAGRAMA RELACIONAL)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/e440d5be022e3330a8302d0e95d89f7c80273653/Diagrama%20relacional.jpg)
 # DIAGRAMA DE COMPONENTES
 El diagrama de componentes UML representan las relaciones entre los componentes individuales del sistema mediante una vista de diseño estática. Pueden ilustrar aspectos de modelado lógico y físico.
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/e440d5be022e3330a8302d0e95d89f7c80273653/Diagrama%20de%20componentes.png)
 # DIAGRAMA DE ESTADOS
 El diagrama de estados muestra los estados por los que pasa una máquina de estados finitos, es decir, un modelo de comportamiento que consiste en acciones y estados o transiciones a otros estados. El diagrama proporciona un estado inicial y uno final, así como al menos un estado intermedio para cada objeto. El diagrama de estado permite, de este modo, representar el ciclo de vida completo de cualquier sistema, subsistema o componentes o clases de este.
 En este caso nuestro sistema el usuario entra a la página y si ya está registrado entra con su usuario y contraseña y si no se va a la opción de registrase y ahí podrá crear su cuenta otorgando sus datos personales, ya que tenga la cuenta creada podrá iniciar sesión en donde podrá visualizar los servicios que se ofrecen.
 Y si no encuentra el que está buscando podrá buscar un servicio en específico también podrá solicitar el servicio, realizar el pago respectivo del servicio solicitado, gestionar los servicios y visualizar si su servicio ya fue realizado o está en proceso de realizarse.
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/e440d5be022e3330a8302d0e95d89f7c80273653/Diagrama%20de%20estados.png)
 # DIAGRAMA DE DESPLIEGUE
 Los diagramas de despliegue se utilizan para visualizar los procesadores nodos/dispositivos de hardware de un sistema, los enlaces de comunicación entre ellos y la colocación de los archivos de software en ese hardware.
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/e440d5be022e3330a8302d0e95d89f7c80273653/Diagrama%20de%20despliegue.png)
 # MODELO VISTA CONTROLADOR
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/eb3592207d6ad013f2da1886fbec18f54709e1cd/Modelo%20vista%20controlador.png)
 # CONCLUSIONES
 La arquitectura del software nos proporciona una visión global del sistema a construir, los componentes del software incluyen módulos de programas y varias representaciones de datos que son manipulados por el programa a realizar.
 En esta práctica la arquitectura marca decisiones del diseño y proporciona los mecanismos para evaluar los beneficios de la estructura del sistema.
