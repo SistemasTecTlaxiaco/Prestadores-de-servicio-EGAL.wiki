@@ -27,10 +27,10 @@ La arquitectura del software nos proporciona una visión global del sistema a co
 En esta práctica la arquitectura marca decisiones del diseño y proporciona los mecanismos para evaluar los beneficios de la estructura del sistema.
 Una vez de haber desarrollado la documentación de la arquitectura de software, podemos concluir con una buena interfaz, con la definición y el alcance que la arquitectura tendrá, además se presentan los componentes necesarios para tener una buena interfaz con funcionalidad de sus ventanas, herramientas y demás opciones, también se relacionado un gestor de base de datos, con sus componentes, las vista de casos de uso generados en Enterprise Architect, en el cual se trabajaron el registro del usuario, el perfil del mismo, diagramas de clases.
 # BIBLIOGRAFÍA
-BLOG CREATELY. (15 de Junio de 2020). Recuperado el 18 de Abril de 2021, de https://creately.com/blog/es/diagramas/tutorial-de-diagrama-de-despliegue/
-Gomez, D.(1 de Noviembre de 2008).DOSIDEAS. Obtenido de https://dosideas.com/noticias/metodologias/298-como-documentar-la-arquitectura-de-software
-IONOS.(23 de Septiembre de 2020).Recuperado el 18 de Abril de 2021, de https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/diagrama-de-componentes/
-Vidal, M.C.(s.f.). Departamento de Lenguajes y Sistemas informáticos. Recuperado el 18 de Abril de 2021, de http://www.vc.ehu.es/jiwotvim/IngenieriaSoftware/Teoria/BloqueII/UML-5.pdf
+*BLOG CREATELY. (15 de Junio de 2020). Recuperado el 18 de Abril de 2021, de https://creately.com/blog/es/diagramas/tutorial-de-diagrama-de-despliegue/
+*Gomez,D.(1 de Noviembre de 2008).DOSIDEAS. Obtenido de https://dosideas.com/noticias/metodologias/298-como-documentar-la-arquitectura-de-software
+*IONOS.(23 de Septiembre de 2020).Recuperado el 18 de Abril de 2021, de https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/diagrama-de-componentes/
+*Vidal, M.C.(s.f.). Departamento de Lenguajes y Sistemas informáticos. Recuperado el 18 de Abril de 2021, de http://www.vc.ehu.es/jiwotvim/IngenieriaSoftware/Teoria/BloqueII/UML-5.pdf
 
 
 
