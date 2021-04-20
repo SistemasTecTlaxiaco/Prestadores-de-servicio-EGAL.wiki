@@ -1,4 +1,4 @@
-
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/0563eab5e6d8a68fc81ee03230256b341f9ef2fa/Portada%20Arquitectura.png)
 # TABLA DE ILUSTRACIONES
 ### Ilustración 1 Bienvenida	
 ### Ilustración 2 Registrarse	
