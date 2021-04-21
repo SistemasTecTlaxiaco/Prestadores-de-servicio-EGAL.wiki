@@ -36,7 +36,8 @@ La estructura está basada principalmente en los requisitos funcionales y no fun
 # INTERFAZ GRÁFICA
 ## Mockups en Adobe XD
 ### Vista general inicial
-Al principio se muestra una interfaz con el logo de la aplicación y en seguida las opciones de crear una cuenta, o registrarse con Google.
+Al principio se muestra una interfaz con el logo de la aplicación y en seguida las opciones de crear una cuenta,
+o registrarse con Google.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/afb4e48901ead07bcec0a74293082c675649fe15/Principal.png)
 
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/671c4e6cca172821942fc54ebdcbacfc20aaef37/Mockup1.PNG)
