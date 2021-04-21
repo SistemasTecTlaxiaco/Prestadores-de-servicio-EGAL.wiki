@@ -34,6 +34,23 @@ La estructura está basada principalmente en los requisitos funcionales y no fun
 # OBJETIVOS DE LA ARQUITECTURA
 
 # INTERFAZ GRÁFICA
+## Mockups en Adobe XD
+### Vista general inicial
+Al principio se muestra una interfaz con el logo de la aplicación y en seguida las opciones de crear una cuenta, o registrarse con Google.
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/afb4e48901ead07bcec0a74293082c675649fe15/Principal.png)
+
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/671c4e6cca172821942fc54ebdcbacfc20aaef37/Mockup1.PNG)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/d48da41a4cb3d11f3d812817650a3f4337ad15d7/Mockup2.PNG)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/d48da41a4cb3d11f3d812817650a3f4337ad15d7/Mockup3.PNG)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/d48da41a4cb3d11f3d812817650a3f4337ad15d7/Mockup4.PNG)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/d48da41a4cb3d11f3d812817650a3f4337ad15d7/Mockup5.PNG)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/d48da41a4cb3d11f3d812817650a3f4337ad15d7/Mockup6.PNG)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/d48da41a4cb3d11f3d812817650a3f4337ad15d7/Mockup7.PNG)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/d48da41a4cb3d11f3d812817650a3f4337ad15d7/Mockup8.PNG)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/f53bb0f5c49391b2bc25aaea595453d858caba04/Mockup9.PNG)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/f53bb0f5c49391b2bc25aaea595453d858caba04/Mockup10.PNG)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/f53bb0f5c49391b2bc25aaea595453d858caba04/Mockup11.PNG)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/f53bb0f5c49391b2bc25aaea595453d858caba04/Mockup12.PNG)
 
 # DIAGRAMA DE CLASES
 Los diagramas de clases son un tipo de diagrama de estructura porque describen lo que debe estar presente en el sistema que se está modelando, en este caso el diagrama de clase de nuestro proyecto quedo de la siguiente manera:
