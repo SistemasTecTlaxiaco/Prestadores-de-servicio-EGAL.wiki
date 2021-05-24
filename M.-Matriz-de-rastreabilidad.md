@@ -1,1 +1,1 @@
-![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/d121a54cc9bea978fcb3ed5ba23a8612fe542d0b/Camera%20Roll/Matriz%20de%20Rastreabilidad.png)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/fe9d4ad709f73c6526042439302913b257dfecfc/Images/Matriz%20de%20Rastreabilidad.png)
