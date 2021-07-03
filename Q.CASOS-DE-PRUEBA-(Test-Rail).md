@@ -26,7 +26,7 @@ un caso de prueba o test case es un conjunto de condiciones o variables bajo las
 Entonces, para cubrir el software más a fondo y con más detalle, debe crearse al menos un caso de prueba por cada requisito definido y tener en cuenta, todos los elementos de diseño, el uso de todo tipo de datos de entrada/salida y cada comportamiento esperado.
 Para lograr que el ciclo de prueba sea fluido y eficiente, los casos de pruebas deben ser escritos de manera clara y compresibles. Además de permitir que se ejecuten para revisar nuevas funcionalidades.
 Cuando un caso de prueba finaliza su estado podrá ser:
-•	Pasado: si todos los pasos a ejecutar han sido correctos.
+-Pasado: si todos los pasos a ejecutar han sido correctos.
 •	Fallado: si uno o varios pasos han sido erróneos.
 •	Bloqueado: si un caso de prueba anterior bloquea las funciones de los posteriores casos de prueba.
 •	N/A: si un caso de prueba definido ya no aplica al haber habido cambios en la funcionalidad o requisitos.
