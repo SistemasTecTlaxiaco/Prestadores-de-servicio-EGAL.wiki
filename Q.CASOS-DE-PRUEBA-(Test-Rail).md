@@ -95,4 +95,18 @@ Como en la ilustración anterior se obtuvo un caso positivo en la prueba, ahora 
 Una vez que se han registrado y realizado las pruebas correspondientes en Test Rail, nos muestra una gráfica en la cual podemos observar que tan viable son los estados que se han obtenido al realizar las pruebas.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/grafica.png)
 # CONCLUSIONES
+Para el desarrollo de esta práctica se diseñó el grafo del login para calcular la 
+complejidad del sistema prestadores de servicios, también se hizo uso de una 
+plataforma llamada test rail, que nos proporciona la opción de hacer pruebas a 
+nuestro sistema. Para garantizar la calidad del proyecto.
+El testing de software es una de las actividades más importantes y 
+fundamentales en el desarrollo de un proyecto, ya que posibilita los procesos, 
+métodos de trabajo y herramientas necesarias para garantizar la calidad de 
+cualquier desarrollo. Con el fin de poder detectar a tiempo cualquier error y 
+garantizar que el producto cumple con todas las premisas establecidas, 
+el testing debe existir en todas las fases de un proyecto: desde la toma de 
+requerimientos en cliente, pasando por las reuniones de seguimiento, hasta la 
+entrega del producto final. Es más, un proyecto carente de este proceso en todas 
+sus fases acaba generando un mayor coste económico y un mayor esfuerzo durante 
+la fase de pruebas.
 
