@@ -44,3 +44,14 @@ En este apartado se describen las actividades realizadas en esta práctica, como
  	Paquete office
  	Navegador de internet
  	Test Rail
+# PROCEDIMIENTO
+Son todos los pasos que se tienen   que seguir para la realización de la práctica. 
+1.	Leer el documento para calcular la complejidad ciclomática de login que se diseñó para el acceso al sistema.
+Todos los integrantes del equipo nos dimos a la tarea de leer el documento proporcionado por el docente, ya que de esa forma vamos a tener una noción más clara de lo que se va a realizar en esta práctica.
+Complejidad
+Todo aquel que ha programado sabe que el software puede ser más o menos complejo, dependiendo de la naturaleza del problema y de la implementación particular. También se da cuenta de que el software más complejo origina mas problemas: falla con mayor frecuencia, es mas lento de desarrollar, contienen mas defectos. Si, además de desarrollarlo, ha realizado pruebas, sabe que el software más complejo resulta más difícil de probar.
+Ahora bien, la complejidad debida al problema que el software pretende resolver no se podrá reducir. Sin embargo, la complejidad asociada con una implementación particular si se puede analizar y aun reducir.
+Una manera de medir la complejidad del software es el uso de la métrica conocida como “complejidad ciclomatica”, propuesta por McCabe y desarrollada a lo largo de los años. 
+La complejidad ciclomatica se calcula a través de un grafo de control del software bajo análisis y mide, a grandes rasgos, el numero de caminos independientes que pueden ocurrir en la ejecución, entre el inicio y fin del software.
+
+
