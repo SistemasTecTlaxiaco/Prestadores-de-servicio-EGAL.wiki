@@ -26,13 +26,21 @@ un caso de prueba o test case es un conjunto de condiciones o variables bajo las
 Entonces, para cubrir el software más a fondo y con más detalle, debe crearse al menos un caso de prueba por cada requisito definido y tener en cuenta, todos los elementos de diseño, el uso de todo tipo de datos de entrada/salida y cada comportamiento esperado.
 Para lograr que el ciclo de prueba sea fluido y eficiente, los casos de pruebas deben ser escritos de manera clara y compresibles. Además de permitir que se ejecuten para revisar nuevas funcionalidades.
 Cuando un caso de prueba finaliza su estado podrá ser:
--Pasado: si todos los pasos a ejecutar han sido correctos.
+•	Pasado: si todos los pasos a ejecutar han sido correctos.
 •	Fallado: si uno o varios pasos han sido erróneos.
 •	Bloqueado: si un caso de prueba anterior bloquea las funciones de los posteriores casos de prueba.
 •	N/A: si un caso de prueba definido ya no aplica al haber habido cambios en la funcionalidad o requisitos.
 
+
 # PARTICIPANTES DEL PROYECTO
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/fe9d4ad709f73c6526042439302913b257dfecfc/Im%C3%A1genes_wiki/Participantes.PNG)
-# ALCANCE DE LA ARQUITECTURA
-La estructura está basada principalmente en los requisitos funcionales y no funcionales, que se definieron en prácticas anteriores con la finalidad de conocer las necesidades del cliente. Este sistema será implementado en una aplicación móvil, para cual se debe crear una cuenta ingresando los siguientes datos (nombre, correo electrónico y contraseña), o la otra opción es que se registren con su cuenta de Google. Una vez que ya se hay registrado se necesita ingresar otros datos adicionales como (ubicación, ocupación, jornada laboral) y en caso de ser estudiante ingresar (nombre de la escuela, y si cuenta con un título profesional o no). La arquitectura se empleará en un ambiente cliente/servidor, en el que las tareas se reparten entre los proveedores de recursos o servicios, llamados servidores, y los demandantes, llamados clientes. Un cliente realiza peticiones a otro programa, el servidor, quien le da respuesta.
-# OBJETIVOS DE LA ARQUITECTURA
+# OBJETIVO DE LA PRÁCTICA
+El objetivo primordial para la realización de esta practica es realizar un plan de pruebas para nuestro login para que de esa manera se pueda comprender la relación que existe entre cada uno de los elementos que la conforman.
+# DESCRIPCIÓN
+En este apartado se describen las actividades realizadas en esta práctica, como primer punto se tiene que leer el documento de como calcular la complejidad ciclomática, después de tiene que diseñar el grafo de login para calcular la complejidad ciclomática por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login, se debe de utilizar las fórmulas matemáticas para determinar la complejidad ciclomática y determinar cuantos casos de prueba se debe de hacer al login. Una vez hecho todos los pasos anteriores, se crea una cuenta en Test Rail para poder capturar los casos de prueba, ya teniendo la cuenta es momento de redactar el test case.
+# MATERIAL
+ 	GitHub
+ 	Computadora 
+ 	Paquete office
+ 	Navegador de internet
+ 	Test Rail
