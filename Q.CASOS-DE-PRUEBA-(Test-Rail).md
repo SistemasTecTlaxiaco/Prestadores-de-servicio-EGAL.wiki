@@ -56,12 +56,12 @@ La complejidad ciclomatica se calcula a través de un grafo de control del softw
 ### 2.	Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el numero de caminos que ejecuta el login.
 En este apartado primeramente se genera una lista de los pasos que se tienen que seguir para poder accesar al sistema:
 Si ya está registrado, pasar al paso 5.
-* 1. Registro de usuario
-* 1. Validar los campos del formulario
-* 1. Si el mensaje que aparece dice: “usuario creado”: se dirige al paso 5 y si el mensaje dice: “el usuario ya existe verifique los campos” se regresa al paso 2.
-* 1. Ingresar con usuario y contraseña
-* 1. Validar campos 
-* 1. Entrar al sistema
+* Registro de usuario
+* Validar los campos del formulario
+* Si el mensaje que aparece dice: “usuario creado”: se dirige al paso 5 y si el mensaje dice: “el usuario ya existe verifique los campos” se regresa al paso 2.
+* Ingresar con usuario y contraseña
+* Validar campos 
+* Entrar al sistema
 Una vez que se han definido los pasos, ahora se prosigue a realizar el grafo correspondiente.
 
 
