@@ -53,5 +53,5 @@ Todo aquel que ha programado sabe que el software puede ser más o menos complej
 Ahora bien, la complejidad debida al problema que el software pretende resolver no se podrá reducir. Sin embargo, la complejidad asociada con una implementación particular si se puede analizar y aun reducir.
 Una manera de medir la complejidad del software es el uso de la métrica conocida como “complejidad ciclomatica”, propuesta por McCabe y desarrollada a lo largo de los años. 
 La complejidad ciclomatica se calcula a través de un grafo de control del software bajo análisis y mide, a grandes rasgos, el numero de caminos independientes que pueden ocurrir en la ejecución, entre el inicio y fin del software.
-
+h3 2.	Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el numero de caminos que ejecuta el login.
 
