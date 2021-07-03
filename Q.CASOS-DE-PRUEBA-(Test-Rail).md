@@ -1,5 +1,4 @@
-# ÍNDICE
-* LISTA DE ILUSTRACIONES	
+# ÍNDICE	
 * INTRODUCCIÓN	
 * OBJETIVO DE LA PRÁCTICA	
 * DESCRIPCIÓN	
@@ -83,7 +82,7 @@ En la imagen que se muestra a continuación nos podemos percatar que se ha ingre
 Una vez que se hayan registrado los casos de prueba, se prosigue a añadir los resultados correspondientes en cada unos de los casos respectivos, se describe de manera clara y contundente cada una de las características que se pudieron observar a lo largo del desarrollo de la prueba.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/resul1.png)
 
-Como en la ilustración anterior se obtuvo un caso positivo en la prueba, ahora es necesario e idispensable informar que se requiere de pruebas adicionales, ya que de esa forma se puede determinar el correcto funcionamiento del sistema y que no haya errores mas adelante, cuando ya se haya puesto en ejecución el sistema.
+Como en la ilustración anterior se obtuvo un caso positivo en la prueba, ahora es necesario e indispensable informar que se requiere de pruebas adicionales, ya que de esa forma se puede determinar el correcto funcionamiento del sistema y que no haya errores mas adelante, cuando ya se haya puesto en ejecución el sistema.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/resul2.png)
 
 Una vez que se han registrado y realizado las pruebas correspondientes en Test Rail, nos muestra una gráfica en la cual podemos observar que tan viable son los estados que se han obtenido al realizar las pruebas.
