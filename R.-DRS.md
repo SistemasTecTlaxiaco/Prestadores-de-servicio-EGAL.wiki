@@ -25,14 +25,13 @@
 * OBJ-06 Promocionar el trabajo de los empleados, para que de esa manera puedan obtener rápido los empleos
 
 # REQUISITOS DE INFORMACIÓN
-## Los requisitos de información que se necesitan para esta página web son:
+###  Los requisitos de información que se necesitan para esta página web son:
 * RI-01 Información de los Datos del Usuario-Administrador
 * RDI-02 Información de datos del Usuario-Cliente
 * RI-03 Información de los datos del Usuario Que Presta El Servicio
-
 * RI-04 Información de los datos del Servicio que se Ofrece.
 # REQUISTOS FUNCIONALES
-## El proceso de registro en el sistema abarcará el siguiente paso:
+###  El proceso de registro en el sistema abarcará el siguiente paso:
 * RF-01 Ingreso de datos personales de la persona que ofrece sus servicios(nombre completo, teléfono, dirección, etc. así como también datos sobre el servicio que ofrece como, por ejemplo: que servicio ofrece, el costo del servicio, ubicación, etc.
 
 * RF-02 El sistema solo permitirá en ingreso a las personas que habitan en la región de Tlaxiaco tanto para la persona que ofrece el servicio ah sí como la persona que solicita el servicio.
@@ -56,10 +55,10 @@
 * RF-11 Los precios de los servicios que se ofrecen serán visibles.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Imagenes%20wiki/Requisitos%20funcionales.png)
 # DEFINICIÓN DE ACTORES
-## Actores definidos para los casos de uso
+###  Actores definidos para los casos de uso
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Imagenes%20wiki/Actores.png)
 # CASOS DE USO
-## Un diagrama de caso de uso es una descripción de las actividades que deberá realizar alguien o algo para llevar a cabo algún proceso. Los personajes o entidades que participarán en un diagrama de caso de uso se denominan actores.
+###  Un diagrama de caso de uso es una descripción de las actividades que deberá realizar alguien o algo para llevar a cabo algún proceso. Los personajes o entidades que participarán en un diagrama de caso de uso se denominan actores.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Imagenes%20wiki/Casos%20de%20uso.png)
 # REQUISITOS NO FUNCIONALES
 ###CONFIABILIDAD
