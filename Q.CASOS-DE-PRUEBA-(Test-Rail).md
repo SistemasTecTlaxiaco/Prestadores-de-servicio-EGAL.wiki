@@ -58,7 +58,7 @@ Si ya está registrado, pasar al paso 5.
 * Validar campos 
 * Entrar al sistema
 Una vez que se han definido los pasos, ahora se prosigue a realizar el grafo correspondiente.
-![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/grafo.png)
+![](
 ### 3.	Utilizar las fórmulas matemáticas para determinar la complejidad para poder determinar cuantos casos de prueba se debe hacer al login.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/calculo.png)
 
