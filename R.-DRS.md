@@ -12,8 +12,15 @@
 * MATRIZ DE RASTREABILIDAD
 
 # LISTA DE FIGURAS
+### Ilustración 1: Requisitos  funcionales
+### Ilustración 2: Definición de actores
+### Ilustración 3: Casas de uso
+### Ilustración 4: Requisitos no funcionales
 # LISTA DE TABLAS
+### Tabla 1: Participantes en el proyecto
+### Tabla 2: Matriz de rastreabilidad
 # INTRODUCCIÓN
+El proceso de desarrollo de software tiende, cada vez con  mayor énfasis, a ser distribuido o global, donde los participantes se encuentran dispersos geográficamente. A esta moderna forma de trabajo se la denomina Desarrollo Global  de  Software  (DGS).  Varias  razones  han impulsado  este  escenario:  reducción  de  costos,  mejor aprovechamiento  global  de  la  escasa  disponibilidad  de recursos  humanos,  mayor  cantidad  de horas  de trabajo disponibles  en  función  de  las  distintas  zonas  horarias, incentivos  a  la  inversión  en  mercados  emergentes  y crecimiento  significativo  de  la  demanda  mundial  en software. Se  conoce que  el  éxito de  un proyecto  de  software depende  en gran  medida  de una  correcta  ejecución del proceso  de Ingeniería de Requisitos  de Software  (IRS). Tener  una  correcta  definición  de  los  requisitos  de software  es clave  para  obtener un  producto  de calidad que  satisfaga  las  necesidades  y  expectativas  del cliente/usuario. La necesidad de contar con un proceso de IRS  dentro  del  proceso  ingeniería  de  software  es imprescindible para obtener productos de calidad [3]. Así mismo, la calidad de los requisitos mejora en la medida que  hay  mayor  participación  de  las  personas involucradas.  Esta  participación  se  dificulta  cuando  el proceso  de IRS  se realiza  en un  entorno distribuido  de desarrollo,  es  decir,  cuando  los  actores  están geográficamente dispersos. Por ello la IRS en ambientes distribuidos necesita de un adecuado  modelo de proceso que  promueva  y  facilite  la  colaboración  efectiva  y   eficiente  de  los  involucrados,  siendo  las  técnicas  de elicitación y las herramientas de comunicación elementos claves para servir a este propósito.
 # PARTICIPANTES EN EL PROYECTO
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Imagenes%20wiki/Participantes.PNG)
 # OBJETIVOS DEL SISTEMA
@@ -30,7 +37,7 @@
 * RDI-02 Información de datos del Usuario-Cliente
 * RI-03 Información de los datos del Usuario Que Presta El Servicio
 * RI-04 Información de los datos del Servicio que se Ofrece.
-# REQUISTOS FUNCIONALES
+# REQUISITOS FUNCIONALES
 ###  El proceso de registro en el sistema abarcará el siguiente paso:
 * RF-01 Ingreso de datos personales de la persona que ofrece sus servicios(nombre completo, teléfono, dirección, etc. así como también datos sobre el servicio que ofrece como, por ejemplo: que servicio ofrece, el costo del servicio, ubicación, etc.
 
@@ -61,7 +68,7 @@
 ###  Un diagrama de caso de uso es una descripción de las actividades que deberá realizar alguien o algo para llevar a cabo algún proceso. Los personajes o entidades que participarán en un diagrama de caso de uso se denominan actores.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Imagenes%20wiki/Casos%20de%20uso.png)
 # REQUISITOS NO FUNCIONALES
-###CONFIABILIDAD
+### CONFIABILIDAD
 * RNF-01 El sistema no debe tardar más de cinco segundos en mostrar los resultados de una búsqueda. Si se supera este plazo, el sistema detiene la búsqueda y muestra los resultados encontrados.
 
 * RNF-02 El sistema debe de ser Eficiente para los usuarios que puedan requerir de algún tipo de servicio que solicita el cliente.
