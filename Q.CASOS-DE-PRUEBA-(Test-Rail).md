@@ -60,6 +60,15 @@ Si ya está registrado, pasar al paso 5.
 Una vez que se han definido los pasos, ahora se prosigue a realizar el grafo correspondiente.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/grafo.png)
 ### 3.	Utilizar las fórmulas matemáticas para determinar la complejidad para poder determinar cuantos casos de prueba se debe hacer al login.
+Es momento de utilizar una formula matemática para poder determinar el numero de casos de prueba.
+Calculo de la complejidad ciclomática
+A partir de un grafo de control G= (N, V), donde N es un conjunto de nodos y V un conjunto de arcos entre los nodos, se calcula la complejidad ciclomática. 
+Sea a: numero de arcos y n: número de nodos; entonces la complejidad ciclomática o número ciclomático se define como:
+**v(G)=a-n+2**
+En nuestro caso, el numero de nodos es de 7, y el numero de aristas es de 8; entonces al utilizar la formula que se definió anteriormente quedaría de esta forma:
+_v(G)=8-7+2= 3_
+Se ha obtenido el resultado 3, entonces podemos decir que hay 3 caminos para poder accesar al sistema.
+
 ### 4.	Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test case).
 ### 5.	Redactar el test case en Test Rail.
 # RESULTADOS
