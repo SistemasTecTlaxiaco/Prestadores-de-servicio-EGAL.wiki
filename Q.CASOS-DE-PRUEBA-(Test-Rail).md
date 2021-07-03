@@ -1,7 +1,7 @@
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/fe9d4ad709f73c6526042439302913b257dfecfc/Im%C3%A1genes_wiki/Portada%20Arquitectura.png)
 # ÍNDICE
 ### TABLA DE ILUSTRACIONES
-### TABLAS
+
 ### INTRODUCCIÓN
 ### PARTICIPANTES DEL PROYECTO
 ### ALCANCE DE LA ARQUITECTURA
@@ -17,33 +17,20 @@
 ### CONCLUSIONES
 ### BIBLIOGRAFÍA
 # TABLA DE ILUSTRACIONES
-### Ilustración 1: Bienvenida	
-### Ilustración 2: Registrarse	
-### Ilustración 3: Iniciar sesión con Google	
-### Ilustración 4: Ubicación	
-### Ilustración 5: Trabajador	
-### Ilustración 6: Estudiante	
-### Ilustración 7: Foto de perfil	
-### Ilustración 8: Ofertas de empleo	
-### Ilustración 9: Detalles del empleo	
-### Ilustración 10: Icono de usuario	
-### Ilustración 11: Menú desplegable	
-### Ilustración 12: Mensajes enviados y recibidos	
-### Ilustración 13: Ventana de búsquedas	
-### Ilustración 14: Cerrar sesión	
-### Ilustración 15: Diagrama de clases	
-### Ilustración 16: Diagrama de secuencia	
-### Ilustración 17: Vista de datos (Diagrama relacional)	
-### Ilustración 18: Diagrama de componentes	
-### Ilustración 19: Diagrama de estados	
-### Ilustración 20: Diagrama de despliegue	
-### Ilustración 21: Método de vista controlador	
-# TABLAS
-### Tabla 1: Participantes del proyecto	
-### Tabla 2: Objetivos de la arquitectura	
+
+	
 # INTRODUCCIÓN
-A través del presente documento se pretende informar sobre todos los puntos generales de la plataforma desde el punto de vista de la arquitectura, teniendo como base el modelo de VISTA CONTROLADOR, y de esa manera se puede ver los alcances del proyecto para posibles mejoras. Se consideran todos 
-los requisitos, mockups y objetivos que se han venido trabajando hasta la fecha actual, validando cada aspecto con el cliente para conocer su punto de vista y de esa manera hacer cambios o agregar ciertas cosas de modo que el cliente esté satisfecho. Cada integrante cumplió con su debido trabajo.
+Para nadie es un secreto que el inmenso mundo del desarrollo de software ha tomado un auge inimaginable y que a medida que avanza, los niveles de complejidad e interoperabilidad de los sistemas informáticos, programas y aplicaciones incrementan y con ellos, las posibilidades de defectos de esos productos. Es por eso, que los proveedores de software están poniendo más atención a los temas de las pruebas de software antes de lanzar sus productos al mercado.
+Las pruebas de software (Software Testing) comprenden el conjunto de actividades que se realizan para identificar posibles fallos de funcionamiento, configuración o usabilidad de un programa o aplicación, por medio de pruebas sobre el comportamiento del mismo.
+un caso de prueba o test case es un conjunto de condiciones o variables bajo las cuales un analista determinará si una aplicación, un sistema de software (software system), o una característica de éstos es parcial o completamente satisfactoria. Es decir, un caso de prueba es un conjunto de pasos y resultados esperados que se crean a partir de los requisitos del software que se va a probar.
+Entonces, para cubrir el software más a fondo y con más detalle, debe crearse al menos un caso de prueba por cada requisito definido y tener en cuenta, todos los elementos de diseño, el uso de todo tipo de datos de entrada/salida y cada comportamiento esperado.
+Para lograr que el ciclo de prueba sea fluido y eficiente, los casos de pruebas deben ser escritos de manera clara y compresibles. Además de permitir que se ejecuten para revisar nuevas funcionalidades.
+Cuando un caso de prueba finaliza su estado podrá ser:
+•	Pasado: si todos los pasos a ejecutar han sido correctos.
+•	Fallado: si uno o varios pasos han sido erróneos.
+•	Bloqueado: si un caso de prueba anterior bloquea las funciones de los posteriores casos de prueba.
+•	N/A: si un caso de prueba definido ya no aplica al haber habido cambios en la funcionalidad o requisitos.
+
 # PARTICIPANTES DEL PROYECTO
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/fe9d4ad709f73c6526042439302913b257dfecfc/Im%C3%A1genes_wiki/Participantes.PNG)
 # ALCANCE DE LA ARQUITECTURA
