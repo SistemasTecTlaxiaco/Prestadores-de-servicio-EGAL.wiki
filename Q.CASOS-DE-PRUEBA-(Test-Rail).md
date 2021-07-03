@@ -62,16 +62,36 @@ Lo primero es entrar al siguiente enlace https://www.gurock.com/testrail/.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/test1.png)
 
 Como siguiente paso proseguimos con nuestro registro como se muestra en la siguiente ilustración.
-
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/registro1.png)
 
 TestRail es una solución de gestión de casos de prueba para aseguramiento de la calidad (QA) y equipos de desarrollo, que está diseñada para ayudar a los usuarios a organizar, gestionar y rastrear el proceso de prueba del software de la empresa. TestRail permite a los usuarios gestionar todos los proyectos de prueba, paquetes, secciones y casos en una sola ubicación. Los casos de prueba se pueden organizar en paquetes y jerarquías y los historiales de casos de prueba completos permiten el seguimiento de todos los cambios para garantizar la transparencia.
 ### 5.	Redactar el test case en Test Rail.
 En esta parte de definen el caso de prueba, en donde aparece la descripción, de igual forma la precondición y la postcondición.
-
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/casos.png)
-
 # RESULTADOS
 ### 6.	Se debe de correr el test case, si hubiese algún error se capturan una incidencia en GitHub en el tablero de Kanban y se debe de asignar el bug a algún miembro del equipo y arreglarlo.
 Cada uno de los casos que se definieron en el paso anterior fueron registrados mediante el sistema Test Rail, en seguida se muestra la secuencia de pasos que se siguió para realizar el testeo. Lo primero que se debe de realizar es crear un nuevo proyecto en la cual se quedaran almacenados los datos que se vayan obteniendo sobre las pruebas.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/proyecto.png)
+
+En seguida se crea una nueva sección para separar las pruebas unas de otras, para que de esa forma sea más fácil la comprensión.
+![]https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/secciones.png)
+
+En esta imagen podemos observar que se creado la sección para los casos de uso sobre el login.
+![]https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/seccio.png)
+
+En la siguiente imagen podemos observar que se ha creado la sección para los casos de uso sobre el formulario de registro.
+![]https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/secci.png)
+
+En la imagen que se muestra a continuación nos podemos percatar que se ha ingresado los casos de uso correctamente, sobre los cuales nos estamos basando para realizar las pruebas correspondientes de nuestro sistema.
+![]https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/test_cases.png)
+
+Una vez que se hayan registrado los casos de prueba, se prosigue a añadir los resultados correspondientes en cada unos de los casos respectivos, se describe de manera clara y contundente cada una de las características que se pudieron observar a lo largo del desarrollo de la prueba.
+![]https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/resul1.png)
+
+Como en la ilustración anterior se obtuvo un caso positivo en la prueba, ahora es necesario e idispensable informar que se requiere de pruebas adicionales, ya que de esa forma se puede determinar el correcto funcionamiento del sistema y que no haya errores mas adelante, cuando ya se haya puesto en ejecución el sistema.
+![]https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/resul2.png)
+
+Una vez que se han registrado y realizado las pruebas correspondientes en Test Rail, nos muestra una gráfica en la cual podemos observar que tan viable son los estados que se han obtenido al realizar las pruebas.
+![]https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/grafica.png)
+# CONCLUSIONES
+
