@@ -55,13 +55,13 @@ Una manera de medir la complejidad del software es el uso de la métrica conocid
 La complejidad ciclomatica se calcula a través de un grafo de control del software bajo análisis y mide, a grandes rasgos, el numero de caminos independientes que pueden ocurrir en la ejecución, entre el inicio y fin del software.
 ### 2.	Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el numero de caminos que ejecuta el login.
 En este apartado primeramente se genera una lista de los pasos que se tienen que seguir para poder accesar al sistema:
-### ### 1.- Si ya está registrado, pasar al paso 5.
-2.- Registro de usuario
-3.- Validar los campos del formulario
-4.- Si el mensaje que aparece dice: “usuario creado”: se dirige al paso 5 y si el mensaje dice: “el usuario ya existe verifique los campos” se regresa al paso 2.
-5.- Ingresar con usuario y contraseña
-6.- Validar campos 
-7.- Entrar al sistema
+Si ya está registrado, pasar al paso 5.
+* 1. Registro de usuario
+* 1. Validar los campos del formulario
+* 1. Si el mensaje que aparece dice: “usuario creado”: se dirige al paso 5 y si el mensaje dice: “el usuario ya existe verifique los campos” se regresa al paso 2.
+* 1. Ingresar con usuario y contraseña
+* 1. Validar campos 
+* 1. Entrar al sistema
 Una vez que se han definido los pasos, ahora se prosigue a realizar el grafo correspondiente.
 
 
