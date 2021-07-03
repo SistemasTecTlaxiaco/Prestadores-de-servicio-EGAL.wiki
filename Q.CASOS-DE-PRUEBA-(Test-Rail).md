@@ -60,7 +60,7 @@ Si ya está registrado, pasar al paso 5.
 Una vez que se han definido los pasos, ahora se prosigue a realizar el grafo correspondiente.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/grafo.png)
 ### 3.	Utilizar las fórmulas matemáticas para determinar la complejidad para poder determinar cuantos casos de prueba se debe hacer al login.
-
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/calculo.png)
 
 ### 4.	Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test case).
 ### 5.	Redactar el test case en Test Rail.
