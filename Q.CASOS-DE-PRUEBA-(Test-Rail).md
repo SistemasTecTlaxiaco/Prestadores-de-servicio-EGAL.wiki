@@ -60,7 +60,7 @@ Una vez que se han definido los pasos, ahora se prosigue a realizar el grafo cor
 ### 4.	Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test case).
 Lo primero es entrar al siguiente enlace https://www.gurock.com/testrail/.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/test1.png)
-Como siguiente paso proseguimos con nuestro registro como se muestra en la siguiente ilustración.
+**Como siguiente paso proseguimos con nuestro registro como se muestra en la siguiente ilustración.**
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/registro1.png)
 
 TestRail es una solución de gestión de casos de prueba para aseguramiento de la calidad (QA) y equipos de desarrollo, que está diseñada para ayudar a los usuarios a organizar, gestionar y rastrear el proceso de prueba del software de la empresa. TestRail permite a los usuarios gestionar todos los proyectos de prueba, paquetes, secciones y casos en una sola ubicación. Los casos de prueba se pueden organizar en paquetes y jerarquías y los historiales de casos de prueba completos permiten el seguimiento de todos los cambios para garantizar la transparencia.
