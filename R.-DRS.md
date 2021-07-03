@@ -22,18 +22,17 @@
 * OBJ-03 Crear un ambiente laboral inclusivo, donde se refleje el compromiso y la responsabilidad.
 * OBJ-04 Lograr la competitividad y exclusividad en el mercado.
 * OBJ-05 Generar una interacción entre empleado y cliente.
-
 * OBJ-06 Promocionar el trabajo de los empleados, para que de esa manera puedan obtener rápido los empleos
 
 # REQUISITOS DE INFORMACIÓN
-### Los requisitos de información que se necesitan para esta página web son:
+## Los requisitos de información que se necesitan para esta página web son:
 * RI-01 Información de los Datos del Usuario-Administrador
 * RDI-02 Información de datos del Usuario-Cliente
 * RI-03 Información de los datos del Usuario Que Presta El Servicio
 
-RI-04 Información de los datos del Servicio que se Ofrece.
+* RI-04 Información de los datos del Servicio que se Ofrece.
 # REQUISTOS FUNCIONALES
-### El proceso de registro en el sistema abarcará el siguiente paso:
+## El proceso de registro en el sistema abarcará el siguiente paso:
 * RF-01 Ingreso de datos personales de la persona que ofrece sus servicios(nombre completo, teléfono, dirección, etc. así como también datos sobre el servicio que ofrece como, por ejemplo: que servicio ofrece, el costo del servicio, ubicación, etc.
 
 * RF-02 El sistema solo permitirá en ingreso a las personas que habitan en la región de Tlaxiaco tanto para la persona que ofrece el servicio ah sí como la persona que solicita el servicio.
@@ -57,13 +56,13 @@ RI-04 Información de los datos del Servicio que se Ofrece.
 * RF-11 Los precios de los servicios que se ofrecen serán visibles.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Imagenes%20wiki/Requisitos%20funcionales.png)
 # DEFINICIÓN DE ACTORES
-### Actores definidos para los casos de uso
+## Actores definidos para los casos de uso
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Imagenes%20wiki/Actores.png)
 # CASOS DE USO
-### Un diagrama de caso de uso es una descripción de las actividades que deberá realizar alguien o algo para llevar a cabo algún proceso. Los personajes o entidades que participarán en un diagrama de caso de uso se denominan actores.
+## Un diagrama de caso de uso es una descripción de las actividades que deberá realizar alguien o algo para llevar a cabo algún proceso. Los personajes o entidades que participarán en un diagrama de caso de uso se denominan actores.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Imagenes%20wiki/Casos%20de%20uso.png)
 # REQUISITOS NO FUNCIONALES
-## CONFIABILIDAD
+###CONFIABILIDAD
 * RNF-01 El sistema no debe tardar más de cinco segundos en mostrar los resultados de una búsqueda. Si se supera este plazo, el sistema detiene la búsqueda y muestra los resultados encontrados.
 
 * RNF-02 El sistema debe de ser Eficiente para los usuarios que puedan requerir de algún tipo de servicio que solicita el cliente.
@@ -82,7 +81,7 @@ RI-04 Información de los datos del Servicio que se Ofrece.
 * RNF-11 El sistema debe contar con un módulo de ayuda.
 
 * RNF-12 El sistema debe poseer interfaces gráficas bien formadas.
-## DEPENDIBILIDAD
+### DEPENDIBILIDAD
 * RNF-13 El sistema debe tener una disponibilidad del 99,99% de las veces en que un usuario intente accederlo.
 
 * RNF-14 El tiempo para iniciar o reiniciar el sistema no podrá ser mayor a 5 minutos.
@@ -96,7 +95,7 @@ RI-04 Información de los datos del Servicio que se Ofrece.
 * RNF-18 La aplicación deberá consumir menos de 500 Mb de memoria RAM.
 
 * RNF-19 La aplicación no podrá ocupar más de 500 mb de espacio en disco.
-## EFICIENCIA
+### EFICIENCIA
 * RNF-20 Toda funcionalidad del sistema y transacción de negocio debe responder al usuario en menos de 5 segundos.
 
 * RNF-21 El sistema debe ser capaz de operar adecuadamente con hasta 100.000 usuarios con sesiones concurrentes.
