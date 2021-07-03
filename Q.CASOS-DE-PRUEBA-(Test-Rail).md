@@ -1,18 +1,13 @@
 
 # ÍNDICE
-LISTA DE ILUSTRACIONES	
-INTRODUCCIÓN	
-OBJETIVO DE LA PRÁCTICA	
-DESCRIPCIÓN	
-MATERIAL	
-PROCEDIMIENTO	
-RESULTADOS	
-CONCLUSIONES	
-
-# TABLA DE ILUSTRACIONES
-
-
-
+## LISTA DE ILUSTRACIONES	
+## INTRODUCCIÓN	
+## OBJETIVO DE LA PRÁCTICA	
+## DESCRIPCIÓN	
+## MATERIAL	
+## PROCEDIMIENTO	
+## RESULTADOS	
+## CONCLUSIONES	
 	
 # INTRODUCCIÓN
 Para nadie es un secreto que el inmenso mundo del desarrollo de software ha tomado un auge inimaginable y que a medida que avanza, los niveles de complejidad e interoperabilidad de los sistemas informáticos, programas y aplicaciones incrementan y con ellos, las posibilidades de defectos de esos productos. Es por eso, que los proveedores de software están poniendo más atención a los temas de las pruebas de software antes de lanzar sus productos al mercado.
