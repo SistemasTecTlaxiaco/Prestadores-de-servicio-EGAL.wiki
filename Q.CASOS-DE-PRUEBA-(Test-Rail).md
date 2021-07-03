@@ -25,10 +25,6 @@ Cuando un caso de prueba finaliza su estado podrá ser:
 •	Fallado: si uno o varios pasos han sido erróneos.
 •	Bloqueado: si un caso de prueba anterior bloquea las funciones de los posteriores casos de prueba.
 •	N/A: si un caso de prueba definido ya no aplica al haber habido cambios en la funcionalidad o requisitos.
-
-
-# PARTICIPANTES DEL PROYECTO
-![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/fe9d4ad709f73c6526042439302913b257dfecfc/Im%C3%A1genes_wiki/Participantes.PNG)
 # OBJETIVO DE LA PRÁCTICA
 El objetivo primordial para la realización de esta practica es realizar un plan de pruebas para nuestro login para que de esa manera se pueda comprender la relación que existe entre cada uno de los elementos que la conforman.
 # DESCRIPCIÓN
@@ -63,9 +59,9 @@ Una vez que se han definido los pasos, ahora se prosigue a realizar el grafo cor
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/calculo.png)
 ### 4.	Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test case).
 Lo primero es entrar al siguiente enlace https://www.gurock.com/testrail/.
-![]https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/test1.png)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/test1.png)
 Como siguiente paso proseguimos con nuestro registro como se muestra en la siguiente ilustración.
-![]https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/registro1.png)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/registro1.png)
 
 TestRail es una solución de gestión de casos de prueba para aseguramiento de la calidad (QA) y equipos de desarrollo, que está diseñada para ayudar a los usuarios a organizar, gestionar y rastrear el proceso de prueba del software de la empresa. TestRail permite a los usuarios gestionar todos los proyectos de prueba, paquetes, secciones y casos en una sola ubicación. Los casos de prueba se pueden organizar en paquetes y jerarquías y los historiales de casos de prueba completos permiten el seguimiento de todos los cambios para garantizar la transparencia.
 ### 5.	Redactar el test case en Test Rail.
