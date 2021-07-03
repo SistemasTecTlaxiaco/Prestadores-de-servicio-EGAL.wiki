@@ -74,6 +74,7 @@ Cada uno de los casos que se definieron en el paso anterior fueron registrados m
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/proyecto.png)
 
 En seguida se crea una nueva sección para separar las pruebas unas de otras, para que de esa forma sea más fácil la comprensión.
+
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/secciones.png)
 
 En esta imagen podemos observar que se creado la sección para los casos de uso sobre el login.
