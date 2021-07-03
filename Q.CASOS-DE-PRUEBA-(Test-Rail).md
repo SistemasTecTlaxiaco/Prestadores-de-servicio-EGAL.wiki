@@ -63,5 +63,9 @@ Si ya está registrado, pasar al paso 5.
 * Validar campos 
 * Entrar al sistema
 Una vez que se han definido los pasos, ahora se prosigue a realizar el grafo correspondiente.
-
-
+### 3.	Utilizar las fórmulas matemáticas para determinar la complejidad para poder determinar cuantos casos de prueba se debe hacer al login.
+### 4.	Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test case).
+### 5.	Redactar el test case en Test Rail.
+# RESULTADOS
+### 6.	Se debe de correr el test case, si hubiese algún error se capturan una incidencia en GitHub en el tablero de Kanban y se debe de asignar el bug a algún miembro del equipo y arreglarlo.
+Cada uno de los casos que se definieron en el paso anterior fueron registrados mediante el sistema Test Rail, en seguida se muestra la secuencia de pasos que se siguió para realizar el testeo. Lo primero que se debe de realizar es crear un nuevo proyecto en la cual se quedaran almacenados los datos que se vayan obteniendo sobre las pruebas.
