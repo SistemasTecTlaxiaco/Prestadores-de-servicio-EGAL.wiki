@@ -14,7 +14,7 @@
 # LISTA DE FIGURAS
 ### Ilustración 1: Requisitos  funcionales
 ### Ilustración 2: Definición de actores
-### Ilustración 3: Casas de uso
+### Ilustración 3: Casos de uso
 ### Ilustración 4: Requisitos no funcionales
 # LISTA DE TABLAS
 ### Tabla 1: Participantes en el proyecto
