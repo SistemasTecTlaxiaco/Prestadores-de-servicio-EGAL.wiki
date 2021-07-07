@@ -1,5 +1,3 @@
-# ÍNDICE	
-* INTRODUCCIÓN	
 * OBJETIVO	
 * DESCRIPCIÓN	
 * MATERIAL	
@@ -31,3 +29,12 @@ _Ilustración 3: Código del registro._
 
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/35fc9a5ebbb3c96b56a5b49df4c37290700716dc/Carpeta%20de%20im%C3%A1genes/FormularioRegistro.png)
 _Ilustración 4: Formulario del registro._
+
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/ba5b043dda853c6c8a86ca1d9cdb10eb02b4ad43/Carpeta%20de%20im%C3%A1genes/encriptacion.png)
+_Ilustración 5: Encriptación de contraseña._
+
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/ba5b043dda853c6c8a86ca1d9cdb10eb02b4ad43/Carpeta%20de%20im%C3%A1genes/conexion.png)
+_Ilustración 6: Conexión._
+
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/ba5b043dda853c6c8a86ca1d9cdb10eb02b4ad43/Carpeta%20de%20im%C3%A1genes/salir.png)
+_Ilustración 7: Salir._
