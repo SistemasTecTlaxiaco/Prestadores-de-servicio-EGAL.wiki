@@ -22,6 +22,7 @@ Modelo arquitectónico MVC
 ![programacion del MVC](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/pruebas/Im%C3%A1genes_wiki/modeloMVC.jpg)
 
 Se realiza la conexión a la base de datos
+
 ![programacion de la conexion a la base de datos ](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/pruebas/Im%C3%A1genes_wiki/conexion%20BD.jpg)
 
 
