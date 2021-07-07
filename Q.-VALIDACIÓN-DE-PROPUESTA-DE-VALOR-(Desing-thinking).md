@@ -1,3 +1,4 @@
+El Design Thinking consiste en comprender las necesidades de las personas para quienes diseñamos los productos o servicios desarrollando empatía con el usuario objetivo. Es una metodología que gira alrededor de la experiencia del usuario antes que en el producto.
 # PERFIL DEL CLIENTE
 Para saber si existe valor con el cliente se utilizó una herramienta muy útil para 
 denominada Design Thinking, obteniendo los siguientes resultados.
