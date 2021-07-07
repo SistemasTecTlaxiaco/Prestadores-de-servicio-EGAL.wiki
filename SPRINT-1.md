@@ -20,4 +20,4 @@ El objetivo de la autenticación es decidir si "alguien es quien dice ser". Hay 
 En esta práctica se realizó la programación del login el php e donde los usuarios utilizaran nuestro sistema en donde los usuarios se identifican con su nombre de usuario y contraseña para poder entrar al sistema y tener acceso a todas las publicaciones de trabajo en ese momento. Y si acaso es un usuario nuevo tendrá que entrar en una nieva ventana en donde creará su usuario y contraseña insertando sus datos personales.
 
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/e1ab7ce9da16fcd65919e5cf989b939218cd7472/Carpeta%20de%20im%C3%A1genes/C%C3%B3digoLogin.png)
-_Ilustración 11: Código del login._
+_Ilustración 1: Código del login._
