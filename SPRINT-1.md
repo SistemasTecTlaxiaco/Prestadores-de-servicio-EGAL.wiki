@@ -1,6 +1,4 @@
-* OBJETIVO	
-* DESCRIPCIÓN	
-* MATERIAL	
+* OBJETIVO		
 * PROCEDIMIENTO	
 * RESULTADOS	
 * CONCLUSIONES	
@@ -17,7 +15,7 @@ El objetivo de la autenticación es decidir si "alguien es quien dice ser". Hay 
 • Algo que son, como las huellas digitales o la inserción de los patrones
 En esta práctica se realizó la programación del login el php e donde los usuarios utilizaran nuestro sistema en donde los usuarios se identifican con su nombre de usuario y contraseña para poder entrar al sistema y tener acceso a todas las publicaciones de trabajo en ese momento. Y si acaso es un usuario nuevo tendrá que entrar en una nieva ventana en donde creará su usuario y contraseña insertando sus datos personales.
 
-# DESARROLLO
+# PROCEDIMIENTO
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/e1ab7ce9da16fcd65919e5cf989b939218cd7472/Carpeta%20de%20im%C3%A1genes/C%C3%B3digoLogin.png)
 _Ilustración 1: Código del login._
 
@@ -38,3 +36,9 @@ _Ilustración 6: Conexión._
 
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/ba5b043dda853c6c8a86ca1d9cdb10eb02b4ad43/Carpeta%20de%20im%C3%A1genes/salir.png)
 _Ilustración 7: Salir._
+
+# RESULTADOS
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/e1ab7ce9da16fcd65919e5cf989b939218cd7472/Carpeta%20de%20im%C3%A1genes/C%C3%B3digoLogin.png)
+_Ilustración 1: Código del login._
+
+# CONCLUSIÓN
