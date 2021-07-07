@@ -21,3 +21,6 @@ En esta práctica se realizó la programación del login el php e donde los usua
 
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/e1ab7ce9da16fcd65919e5cf989b939218cd7472/Carpeta%20de%20im%C3%A1genes/C%C3%B3digoLogin.png)
 _Ilustración 1: Código del login._
+
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/d92b48afa3857f3573fc70ce0439dbc30cda9ff0/Carpeta%20de%20im%C3%A1genes/formularioLogin.png)
+_Ilustración 2: Formulario del login._
