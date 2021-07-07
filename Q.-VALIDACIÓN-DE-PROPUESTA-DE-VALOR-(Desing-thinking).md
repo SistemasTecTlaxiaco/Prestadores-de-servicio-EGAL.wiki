@@ -1,4 +1,4 @@
-#PERFIL DEL CLIENTE
+# PERFIL DEL CLIENTE
 Para saber si existe valor con el cliente se utilizó una herramienta muy útil para 
 denominada Design Thinking, obteniendo los siguientes resultados.
 ## 1. Trabajo del cliente
@@ -12,4 +12,10 @@ denominada Design Thinking, obteniendo los siguientes resultados.
 ## 3. Alegrías
 * a) Alegrías necesarias: Se cuenta con la herramienta de geolocalización.
 * b) Alegrías esperadas: en esta parte se pude visualizar la información de los trabajadores, así como sus cartas de recomendación de sus trabajos anteriores para darse una idea de que son personas honradas y sobre todo responsables en su labor.
-c) Alegrías deseadas: Promociones y disponibilidad de horario.
+* c) Alegrías deseadas: Promociones y disponibilidad de horario.
+# PROPUESTA DE VALOR
+A continuación, se presentan los elementos para establecer la propuesta de valor 
+que son las cosas que se ofrecen al cliente.
+* 1. Productos y servicios: Se refiere a los diferentes productos que ofrece la página.
+* 2. Aliviadores de frustraciones: En esta parte la página cumplirá con lo requerido por el cliente para que de esa forma no haya frustración ni clientes decepcionados. 
+* 3. Creadores de alegrías: Hace referencia a como nuestro servicio servirá para cumplir las necesidades de los clientes, pero sobre todo sobresalir en el mercado.
