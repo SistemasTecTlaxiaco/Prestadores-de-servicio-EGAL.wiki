@@ -7,14 +7,14 @@
 * RESULTADOS	
 * CONCLUSIONES	
 	
-# INTRODUCCIÓN
-La propuesta de valor es una estrategia que pone en marcha la empresa para distinguirse de sus competidores por algo en concreto y así obtener el beneplácito del público. Se trata de destacar en que es mejor un negocio y cómo va a beneficiar eso a las personas que utilicen esos servicios o productos y no los de la competencia.
-Elegir una buena propuesta de valor va a hacer que el negocio creado se vea beneficiado. Los objetivos principales son los siguientes:
-•	Distinguir la marca de la competencia.
-•	Ofrecer una opción útil a los clientes para resolver sus problemas.
-•	Destacar lo que mejor hace la empresa. 
-•	Ofrecer confianza al público para el que se trabaja. 
 # OBJETIVO
-El objetivo de la a propuesta de valor. Una propuesta de valor ÚNICA o al menos distinta, es la clave para convertir visitas en clientes. Demuestra que entiendes a tu cliente, demuestra que entiendes sus problemas.
-Tienes lo que necesita, tu Producto/Servicio/Idea es la solución a sus problemas.
-De todas las soluciones que existen en el mercado, la tuya es la definitiva
+Asegurar la identidad de los usuarios que acceden a la aplicación.
+Garantizar el acceso a recursos protegido. 
+# DESCRIPCIÓN
+Se analizan la vulnerabilidad que pueden darse a la aplicación a la hora de identificar sus usuarios y los permisos que estos poseen. Recogiendo una serie de recomendaciones para el desarrollo de la aplicación que, tenidas en cuenta, ayuden a mitigar los riesgos de producirse situaciones como el escalado de privilegios o la suplantación de identidad.
+Hay dos procesos distintos que intervienen cuando se trata de permitir a un usuario acceder a páginas específicas de un sitio web:
+La autenticación es el proceso de identificación de un individuo sobre la base de sus credenciales (normalmente nombre de usuario y contraseña).
+El objetivo de la autenticación es decidir si "alguien es quien dice ser". Hay dos formas de reconocer a un usuario, que se conocen como factores:
+• Algo que saben, como una contraseña o PIN
+• Algo que son, como las huellas digitales o la inserción de los patrones
+En esta práctica se realizó la programación del login el php e donde los usuarios utilizaran nuestro sistema en donde los usuarios se identifican con su nombre de usuario y contraseña para poder entrar al sistema y tener acceso a todas las publicaciones de trabajo en ese momento. Y si acaso es un usuario nuevo tendrá que entrar en una nieva ventana en donde creará su usuario y contraseña insertando sus datos personales.
