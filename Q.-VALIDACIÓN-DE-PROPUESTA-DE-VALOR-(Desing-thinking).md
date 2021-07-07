@@ -13,6 +13,8 @@ denominada Design Thinking, obteniendo los siguientes resultados.
 * a) Alegrías necesarias: Se cuenta con la herramienta de geolocalización.
 * b) Alegrías esperadas: en esta parte se pude visualizar la información de los trabajadores, así como sus cartas de recomendación de sus trabajos anteriores para darse una idea de que son personas honradas y sobre todo responsables en su labor.
 * c) Alegrías deseadas: Promociones y disponibilidad de horario.
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/perfil.png)
+
 # PROPUESTA DE VALOR
 A continuación, se presentan los elementos para establecer la propuesta de valor 
 que son las cosas que se ofrecen al cliente.
