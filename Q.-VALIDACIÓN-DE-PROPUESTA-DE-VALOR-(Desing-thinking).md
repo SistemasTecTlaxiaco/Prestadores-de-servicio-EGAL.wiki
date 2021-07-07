@@ -2,7 +2,7 @@
 Para saber si existe valor con el cliente se utilizó una herramienta muy útil para 
 denominada Design Thinking, obteniendo los siguientes resultados.
 ## 1. Trabajo del cliente
-* Funcionales: En la página web se puede encontrar información relevante acerca de los servicios que se ofrecen, de igual manera a la hora de contratar algún trabajador se puede realizar el pago de forma electrónica o personalmente. El cliente es el encargado de dar sus puntos de vista acerca de la página.
+* a) Funcionales: En la página web se puede encontrar información relevante acerca de los servicios que se ofrecen, de igual manera a la hora de contratar algún trabajador se puede realizar el pago de forma electrónica o personalmente. El cliente es el encargado de dar sus puntos de vista acerca de la página.
 b) Sociales: Actualmente los seres humanos están en las redes sociales, 
 donde interactúan unas con otras, esta podría ser una manera efectiva 
 de compartir información de la página que se encarga de ofrecer 
