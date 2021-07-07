@@ -54,9 +54,4 @@ _Ilustración 11: Página principal._
 _Ilustración 112: Nosotros._
 
 # CONCLUSIÓN
-Una vez de haber desarrollado la documentación de Login para Back-end,, podemos concluir con una buen desarrollo y codificación del login ,con el alcance que tendrá, además se presentan los componentes necesarios para tener una buena conexión con la base de datos para que sea funcional e interactivo con el cliente al igual que sea fácil de interactuar con funcionalidad de sus botones como el registro y el acceso del usuario ,el registro del usuario es relacionado un gestor de base de datos, con sus componentes necesario para la captura y almacenamiento de datos del usuario teniendo en cuenta la seguridad y encriptación de datos
-La encriptación es el proceso de ofuscar datos mediante el uso de una clave o contraseña que consigue quienes accedan a ellos sin la password adecuada, no puedan encontrar ninguna utilidad en los mismos, puesto que resulta imposible descifrar su contenido. en el caso de que el ordenador host de la base de datos estuviese mal configurado y un hacker llegase a obtener datos confidenciales, Al plantearse la encriptación de datos hay que tener en cuenta que:
-
-El cifrado no resuelve los problemas de control de acceso.
-Esta opción sí que mejora la seguridad, al limitar la pérdida de datos incluso si se omitieran esos controles.
-Se tomo en cuenta todo para el desarrollo del login.
+Una vez de haber desarrollado la documentación de Login para Back-end,, podemos concluir con una buen desarrollo y codificación del login ,con el alcance que tendrá, además se presentan los componentes necesarios para tener una buena conexión con la base de datos para que sea funcional e interactivo con el cliente al igual que sea fácil de interactuar con funcionalidad de sus botones como el registro y el acceso del usuario ,el registro del usuario es relacionado a un gestor de base de datos, con sus componentes necesario para la captura y almacenamiento de datos del usuario teniendo en cuenta la seguridad y encriptación de datos.
