@@ -89,6 +89,10 @@ Y si no encuentra el que está buscando podrá buscar un servicio en específico
 Los diagramas de despliegue se utilizan para visualizar los procesadores nodos/dispositivos de hardware de un sistema, los enlaces de comunicación entre ellos y la colocación de los archivos de software en ese hardware.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/fe9d4ad709f73c6526042439302913b257dfecfc/Im%C3%A1genes_wiki/Diagrama%20de%20despliegue.png)
 # MODELO VISTA CONTROLADOR
+* Modelo Vista Controlador (MVC) es un estilo de arquitectura de software que separa los datos de una aplicación, la interfaz de usuario, y la lógica de control en tres componentes distintos.
+* Se trata de un modelo muy maduro y que ha demostrado su validez a lo largo de los años en todo tipo de aplicaciones, y sobre multitud de lenguajes y plataformas de desarrollo.
+* El Modelo que contiene una representación de los datos que maneja el sistema, su lógica de negocio, y sus mecanismos de persistencia.
+* La Vista, o interfaz de usuario, que compone la información que se envía al cliente y los mecanismos interacción con éste.
 ![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/fe9d4ad709f73c6526042439302913b257dfecfc/Im%C3%A1genes_wiki/Modelo%20vista%20controlador.png)
 # CONCLUSIONES
 La arquitectura del software nos proporciona una visión global del sistema a construir, los componentes del software incluyen módulos de programas y varias representaciones de datos que son manipulados por el programa a realizar.
