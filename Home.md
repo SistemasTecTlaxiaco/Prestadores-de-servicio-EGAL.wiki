@@ -12,12 +12,14 @@ Prestadores de servicio "EGAL" es una página web para prestadores de servicios 
 ### LIDER DE EQUIPO
 GONZÁLEZ HERNÁNDEZ ANTONIO 
 
- ### TALENTOS
+ ### PARTICIPANTES DEL PROYECTO
 * AGUILAR AVENDAÑO EVA
 
 * HERNÁNDEZ SANTIAGO GRACIELA
 
 * QUIROZ CORTES LIZZETH 
 
+#SBIENVENIDA
+# LINKS
 
 
