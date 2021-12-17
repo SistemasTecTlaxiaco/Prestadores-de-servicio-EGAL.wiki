@@ -6,6 +6,7 @@ Alejandro Valle Acevedo (en adelante, CLIENTE), con domicilio conocido, 69800, d
 Los contratantes se reconocen recíprocamente, en el carácter en que intervienen, plena capacidad jurídica para contratar y en el caso de representar a terceros, cada uno de los intervinientes asegura que, el poder con el que actúa no ha sido revocado ni limitado, y que es bastante para obligar a sus representados en virtud de este CONTRATO DE DESARROLLO DE SOFTWARE y a tal objeto: 
 
 
+
 EXPONEN:
 I. Que EMPRESA DESARROLLADORA de conformidad con su objeto social, se dedica a la programación e integración de sistemas de software. 
 II. Que EMPRESA CLIENTE está interesada en contratar a EMPRESA DESARROLLADORA un sistema de software con los requisitos y estipulaciones acordados en este contrato. 
@@ -74,27 +75,18 @@ NOVENA. - GENERAL
 Personal: cada parte asume, a título exclusivo el carácter de patrono o empresario de su personal empleado para la ejecución del presente contrato. 
 Interlocutores válidos: para llevar a cabo las comunicaciones necesarias durante la ejecución del contrato se nombran como interlocutores válidos: 
 
-
-Interlocutores válidos: 
-para llevar a cabo las comunicaciones necesarias durante l
-a ejecución del contrato se nombran como interlocutores válidos:
-POR EMPRESA CLIENTE 
-Sr. Alejandro Valle Acevedo 
-Tlaxiaco, Oaxaca 
-953 162 8503 
-Alex20 @gmail.com 
+![firma del contrato con el cliente ](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/desarrollo/Im%C3%A1genes_wiki/firmas.png)
 
 
+Efecto: El presente contrato surtirá efecto a partir de la fecha de su firma.
+Cesión del contrato: Las partes no pueden ceder, transferir ni delegar el presente contrato o alguna de sus obligaciones, ni subrogar a terceros en cualquier forma válida en derecho, ni gravar o hipotecar alguno de los derechos contemplados en el contrato, sin la previa conformidad escrita de la otra parte.
+Contrato completo: El presente contrato, incluidos los anexos que irán generando los documentos de requisitos con las firmas de aceptación de las partes, constituyen el total del contrato entre las partes sobre el objeto del mismo, y sustituye, deroga y deja sin efecto cualquier otro acuerdo referido al mismo objeto a que hubieren llegado las partes con anterioridad a la fecha de la firma.
 
-	     
+Nulidad o anulabilidad: La declaración de cualquiera de estas estipulaciones como nula, inválida o ineficaz no afectará a la validez o eficacia de las restantes, que continuarán vinculando a las partes.
+La renuncia de una parte a exigir en un momento determinado el cumplimiento de uno de los pactos acordados no implica una renuncia con carácter general ni puede crear un derecho adquirido para la otra parte.
+Exención de responsabilidad: ninguna de las partes será responsable por incumplimiento o retraso de sus obligaciones si la falta de ejecución o retraso fuera consecuencia de caso fortuito o fuerza mayor.
 
-POR EMPRESA DESARROLLADORA
-Ing. Antonio González Hernández
-Privada Jazmín N°1, de la Heroica Ciudad
-de Tlaxiaco
-951 587 9097
-Hernandezantonio4523@gmail.com
+DÉCIMA. - SUMISIÓN
 
-
-
-
+Las partes contratantes, con renuncia de su propio fuero o del que pudiera corresponderles, en cuantas cuestiones o litigios se susciten del motivo de la interpretación, aplicación o cumplimiento del presente acuerdo, se someten a la Jurisdicción y Competencia de los Juzgados de Tlaxiaco y sus Tribunales superiores. La ley aplicable será la mexicana.
+Y en prueba de conformidad ambas partes firman el presente, por duplicado ejemplar y a un solo efecto en la fecha y lugar indicado.
