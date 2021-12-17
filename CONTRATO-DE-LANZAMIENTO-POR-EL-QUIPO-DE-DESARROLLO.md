@@ -32,28 +32,38 @@ A los efectos y finalidad de este contrato, por entrega se entiende:
 a) Integración e instalación en estado de funcionamiento correcto, por parte de EMPRESA DESARROLLADORA del software desarrollado, sobre los equipos de hardware de producción, que para tal fin EMPRESA CLIENTE tendrá disponibles y accesibles telemática y físicamente para el personal técnico de EMPRESA DESARROLLADORA. 
 b) Entrega de EMPRESA DESARROLLADORA a EMPRESA CLIENTE, en formato digital, todos los productos y subproductos de software desarrollados: código fuente, ejecutables en su caso, y documentación desarrollada: diseño, análisis, pruebas.
 Se considerará por entregada una parte del sistema cuando se encuentre instalada y en condiciones de operar sin errores aparentes, y entregados en formato digital los productos y sub-productos de software generados en el ciclo de desarrollo. 
+
 QUINTA. - VALIDACIÓN DE LAS ENTREGAS PARCIALES 
+
 Tras la entrega de cada parte del sistema, EMPRESA CLIENTE dispondrá de 20 días naturales para realizar las pruebas de verificación y validación que estime oportunas. 
 Si durante las pruebas encontrara errores o deficiencias, lo notificará por escrito a EMPRESA DESARROLLADORA, para que proceda a contrastarlos y subsanarlos. 
 Si fuera necesario subsanar errores, EMPRESA DESARROLLADORA una vez realizados los arreglos, procederá a una nueva entrega. 
 Si los errores detectados afectan a funcionalidades básicas para el funcionamiento del sistema Prestadores de Servicios EGAL, e implican que no puede ponerse en explotación el subsistema desarrollado, la fecha de la entrega con los errores subsanados es la que se computará como fecha de entrega válida, y tras la cual EMPRESA CLIENTE dispondrá nuevamente de 20 días naturales para realizar pruebas de verificación y validación. 
 Si pasados 20 días naturales tras la entrega EMPRESA CLIENTE no indicara problemas o deficiencias, se entenderá que la entrega ha sido validada por EMPRESA CLIENTE. 
+
 SEXTA. - PROPIEDAD INTELECTUAL 
+
 Corresponden a EMPRESA CLIENTE cualesquiera derechos de explotación derivados de la Ley de Propiedad Intelectual, tanto del sistema programado, como de los subsistemas que lo integran, y que igualmente hayan sido desarrollados por EMPRESA DESARROLLADORA, así como de todos los subproductos: documentación técnica de análisis y diseño, documentación de planificación y pruebas, etc. 
 EMPRESA DESARROLLADORA garantiza que los trabajos y servicios prestados a EMPRESA CLIENTE por el objeto de este contrato no infringen ni vulneran los derechos de propiedad intelectual o industrial o cualesquiera otros derechos legales o contractuales de terceros. 
+
 SÉPTIMA. – GARANTÍA 
+
 Una vez entregada y validada cada parte, se iniciará un periodo de garantía del correcto funcionamiento y adecuación a los requisitos de rendimiento y calidad de 12 meses. 
 La garantía cubrirá el servicio de mantenimiento correctivo por parte de EMPRESA DESARROLLADORA, con un tiempo de respuesta a las notificaciones de incidencias inferior a las cinco horas laborables desde la notificación, y un tiempo de reparación acorde al esfuerzo técnico necesario para su reparación. 
 La garantía no cubre operaciones de mantenimiento adaptativo o perfectivo. 
+
 OCTAVA. - RESOLUCIÓN DEL CONTRATO 
+
 El presente contrato quedará resuelto al producirse alguna de las siguientes causas: 
 Entrega y validación de la parte del desarrollo consignada como última en el contrato de requisitos de dicha parte. 
 Por decisión de EMPRESA CLIENTE. Si la resolución por esta causa y la comunicación a EMPRESA DESARROLLADORA se produjera a mitad de un ciclo de programación, la resolución se llevará a cabo al finalizar el mismo. 
 Incumplimiento de las obligaciones correspondientes a cada parte. La resolución por esta causa podrá dar lugar a indemnización por daños y perjuicios causados por el incumplimiento. 
 Por hallarse cualquiera de las partes en un supuesto de caso fortuito o fuerza mayor. 
 Si el contrato se resuelve anticipadamente sin producir la entrega del sistema de software en su totalidad o en la forma dispuesta en este contrato, ambas partes colaborarán de buena fe y en especial EMPRESA DESARROLLADORA para facilitar, bien la contratación de una nueva entidad que dé continuidad a los trabajos, o bien para que EMPRESA CLIENTE pueda continuar con los trabajos, y en cualquiera de los casos facilitar la transferencia del conocimiento y subproductos generados. 
-A la resolución del contrato, EMPRESA DESARROLLADORA, con independencia de las entregas parciales hayan realizado, entregará a EMPRESA CLIENTE todos los productos y documentación del software producidos, con un sistema de clasificación y acceso que permita identificar las versiones de cada componente conforme a cada versión del sistema construido. 
+A la resolución del contrato, EMPRESA DESARROLLADORA, con independencia de las entregas parciales hayan realizado, entregará a EMPRESA CLIENTE todos los productos y documentación del software producidos, con un sistema de clasificación y acceso que permita identificar las versiones de cada componente conforme a cada versión del sistema construido.
+ 
 NOVENA. - GENERAL 
+
 Personal: cada parte asume, a título exclusivo el carácter de patrono o empresario de su personal empleado para la ejecución del presente contrato. 
 Interlocutores válidos: para llevar a cabo las comunicaciones necesarias durante la ejecución del contrato se nombran como interlocutores válidos: 
 
