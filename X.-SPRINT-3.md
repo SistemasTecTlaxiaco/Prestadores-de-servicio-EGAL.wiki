@@ -1,39 +1,26 @@
-# Desarrollo
+# DISEÑO
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/3c2375b60487849090f6dd7ebd64beb504cb396b/Carpeta%20de%20im%C3%A1genes/login.png)
 
-En este sprint se realizó la programación del login el php e donde los usuarios utilizaran nuestro sistema en donde los usuarios se identifican con su nombre de usuario y contraseña para poder entrar al sistema y tener acceso a todas las publicaciones de trabajo en ese momento. Y si acaso es un usuario nuevo tendrá que entrar en una nieva ventana en donde creará su usuario y contraseña insertando sus datos personales.
-![pagina de inicio ](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/master/Im%C3%A1genes_wiki/Principal.png)
+_Ilustración 1: Login._
 
-1.  Después que ejecutamos el programa, se empieza a programar el login
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/3c2375b60487849090f6dd7ebd64beb504cb396b/Carpeta%20de%20im%C3%A1genes/registro.png)
 
-![programacion del login ](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/pruebas/Im%C3%A1genes_wiki/codigo_login.jpg)
+_Ilustración 2: Registro._
 
- Después de ahí se empieza a programar lo del servidor
+# CODIFICACIÓN
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/e1ab7ce9da16fcd65919e5cf989b939218cd7472/Carpeta%20de%20im%C3%A1genes/C%C3%B3digoLogin.png)
+_Ilustración 3: Código del login._
 
-![programacion del servidor ](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/pruebas/Im%C3%A1genes_wiki/programaciondelservidor.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/d92b48afa3857f3573fc70ce0439dbc30cda9ff0/Carpeta%20de%20im%C3%A1genes/formularioLogin.png)
 
+_Ilustración 4: Formulario del login._
 
-Aplicación Web Responsiva
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/35fc9a5ebbb3c96b56a5b49df4c37290700716dc/Carpeta%20de%20im%C3%A1genes/C%C3%B3digoRegistro.png)
 
-![aplicacion web responsiva](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/pruebas/Im%C3%A1genes_wiki/responsiva.jpg)
+_Ilustración 5: Código del registro._
 
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/35fc9a5ebbb3c96b56a5b49df4c37290700716dc/Carpeta%20de%20im%C3%A1genes/FormularioRegistro.png)
 
-Modelo arquitectónico MVC
+_Ilustración 6: Formulario del registro._
 
-![programacion del MVC](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/pruebas/Im%C3%A1genes_wiki/modeloMVC.jpg)
-
-Se realiza la conexión a la base de datos
-
-![programacion de la conexion a la base de datos ](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/pruebas/Im%C3%A1genes_wiki/conexion%20BD.jpg)
-
-
-
-ya que se termina de programar se ejecuta el programa y el resultado es el siguiente:
-
-![resultado de la ejecucion ](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/pruebas/Im%C3%A1genes_wiki/resultado1.jpg)
-
-
-
-
-
-
-
+# PRUEBAS
