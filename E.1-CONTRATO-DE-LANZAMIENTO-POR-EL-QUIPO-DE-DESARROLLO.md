@@ -1,6 +1,8 @@
 Heroica ciudad de Tlaxiaco, Oaxaca a 15 de diciembre de 2021.
+
 DE UNA PARTE:
 Sistemas Tec Tlaxiaco (en adelante, EMPRESA DESARROLLADORA), con domicilio en Privada Jazmín N°1, de la Heroica Ciudad de Tlaxiaco, en su nombre y representación Ing. Antonio González Hernández, actuando en calidad de Líder del proyecto y Scrum Master. 
+
 Y DE OTRA: 
 Alejandro Valle Acevedo (en adelante, CLIENTE), con domicilio conocido, 69800, de la Heroica Ciudad de Tlaxiaco, y en su nombre y representación Sr. Alejandro Valle Acevedo, actuando en calidad de Representante. 
 Los contratantes se reconocen recíprocamente, en el carácter en que intervienen, plena capacidad jurídica para contratar y en el caso de representar a terceros, cada uno de los intervinientes asegura que, el poder con el que actúa no ha sido revocado ni limitado, y que es bastante para obligar a sus representados en virtud de este CONTRATO DE DESARROLLO DE SOFTWARE y a tal objeto: 
