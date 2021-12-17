@@ -24,3 +24,8 @@ _Ilustración 5: Código del registro._
 _Ilustración 6: Formulario del registro._
 
 # PRUEBAS
+En esta imagen podemos observar que se creado la sección para los casos de uso sobre el login.
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/seccio.png)
+
+Una vez que se han registrado y realizado las pruebas correspondientes en Test Rail, nos muestra una gráfica en la cual podemos observar que tan viable son los estados que se han obtenido al realizar las pruebas.
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/wiki/Carpeta%20de%20im%C3%A1genes/grafica.png)
