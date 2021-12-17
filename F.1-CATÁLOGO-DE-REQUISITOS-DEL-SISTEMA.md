@@ -1,0 +1,91 @@
+### Requisitos de información
+Los requisitos de información que se necesitan para esta página web son:
+
+* RI-01 Información de los Datos del Usuario-Administrador
+
+* RDI-02 Información de datos del Usuario-Cliente
+
+* RI-03 Información de los datos del Usuario Que Presta El Servicio
+
+* RI-04 Información de los datos del Servicio que se Ofrece.
+
+### Requisitos de funcionales
+El proceso de registro en el sistema abarcará el siguiente paso:
+
+* RF-01 Ingreso de datos personales de la persona que ofrece sus servicios(nombre completo, teléfono, dirección, etc. así como también datos sobre el servicio que ofrece como, por ejemplo: que servicio ofrece, el costo del servicio, ubicación, etc.
+
+* RF-02 El sistema solo permitirá en ingreso a las personas que habitan en la región de Tlaxiaco tanto para la persona que ofrece el servicio ah sí como la persona que solicita el servicio.
+
+* RF-03 Los servicios a publicar en la página o aplicación web son de todo tipo como, por ejemplo: electricista, niñera, cocinera, enfermera, etc.
+
+* RF-04 El sistema enviará una alerta al administrador del sistema cuando ocurra alguno de los siguientes eventos: Registro de nueva cuenta, ingreso al sistema por parte del cliente, 2 o más intentos fallidos en el ingreso de la contraseña de usuario y cambio de contraseña de usuario.
+
+* RF-05 Los prestadores de servicios pueden aceptar solicitudes, y también pueden aprobarlas, pero no las pueden borrar.
+
+* RF-06 El sistema debe visualizarse y funcionar correctamente en cualquier dispositivo móvil.
+
+* RF-07 Al aprobar una solicitud, la solicitud pasará al siguiente paso del flujo de trabajo. 
+
+* RF-08 El sistema enviará un correo electrónico cuando se registre alguna de las actividades nuevas.
+
+* RF-09 Se permitirá el registro de nuevos servicios con datos obligatorios.
+
+* RF-10 El cliente visualizara los servicios que están disponibles.
+
+* RF-11 Los precios de los servicios que se ofrecen serán visibles.
+
+
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/fe9d4ad709f73c6526042439302913b257dfecfc/Images/Requisitos%20funcionales.png)
+
+### Requisitos no funcionales
+CONFIABILIDAD
+
+* RNF-01 El sistema no debe tardar más de cinco segundos en mostrar los resultados de una búsqueda. Si se supera este plazo, el sistema detiene la búsqueda y muestra los resultados encontrados.
+
+* RNF-02 El sistema debe de ser Eficiente para los usuarios que puedan requerir de algún tipo de servicio que solicita el cliente.
+
+* RNF-03 El sistema debe ser capaz de operar adecuadamente con hasta 1.000 usuarios con sesiones concurrentes.
+
+* RNF-04 Los datos modificados en la base de datos deben ser actualizados para todos los usuarios que acceden en menos de 2 segundos.
+
+* RNF-05 Los permisos de acceso al sistema podrán ser cambiados solamente por el administrador de acceso a datos (encargado que maneja la aplicación).
+
+USABILIDAD
+
+* RBF-08 El tiempo de aprendizaje del sistema por un usuario deberá ser menor a 4 horas.
+
+* RNF-09 La tasa de errores cometidos por el usuario deberá ser menor del 1% de las acciones totales ejecutadas en el sistema.
+
+* RNF-10 El sistema debe proporcionar mensajes de error que sean informativos y orientados a los usuarios.
+
+* RNF-11 El sistema debe contar con un módulo de ayuda.
+
+* RNF-12 El sistema debe poseer interfaces gráficas bien formadas.
+
+DEPENDIBILIDAD
+
+* RNF-13 El sistema debe tener una disponibilidad del 99,99% de las veces en que un usuario intente accederlo.
+
+* RNF-14 El tiempo para iniciar o reiniciar el sistema no podrá ser mayor a 5 minutos.
+
+* RNF-15 La tasa de tiempos de falla del sistema no podrá ser mayor al 0,5% del tiempo de operación total.
+
+* RNF-16 El promedio de duración de fallas no podrá ser mayor a 15 minutos.
+
+* RNF-17 La probabilidad de falla del Sistema no podrá ser mayor a 0,05.
+
+* RNF-18 La aplicación deberá consumir menos de 500 Mb de memoria RAM.
+
+* RNF-19 La aplicación no podrá ocupar más de 500 mb de espacio en disco.
+
+EFICIENCIA
+
+* RNF-20 Toda funcionalidad del sistema y transacción de negocio debe responder al usuario en menos de 5 segundos.
+
+* RNF-21 El sistema debe ser capaz de operar adecuadamente con hasta 100.000 usuarios con sesiones concurrentes.
+
+* RNF-22 Los datos modificados en la base de datos deben ser actualizados para todos los usuarios que acceden en menos de 2 segundos.
+
+
+
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL-/blob/fe9d4ad709f73c6526042439302913b257dfecfc/Images/Requisitos%20no%20funcionales.png)
