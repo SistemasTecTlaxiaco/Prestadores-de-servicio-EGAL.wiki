@@ -1,27 +1,19 @@
 # DISEÑO
-![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/3c2375b60487849090f6dd7ebd64beb504cb396b/Carpeta%20de%20im%C3%A1genes/login.png)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/f4f3b01ab9f3759e3cbe47f1986e07265338b5ec/Im%C3%A1genes_wiki/Informacion.png)
 
-_Ilustración 1: Login._
+_Ilustración 1: Más información de empleo._
 
-![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/3c2375b60487849090f6dd7ebd64beb504cb396b/Carpeta%20de%20im%C3%A1genes/registro.png)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/f4f3b01ab9f3759e3cbe47f1986e07265338b5ec/Im%C3%A1genes_wiki/Registrar.png)
 
-_Ilustración 2: Registro._
+_Ilustración 2: Registrar._
 
 # CODIFICACIÓN
-![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/e1ab7ce9da16fcd65919e5cf989b939218cd7472/Carpeta%20de%20im%C3%A1genes/C%C3%B3digoLogin.png)
-_Ilustración 3: Código del login._
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/0140a0625e2f20857077683a00c672352c0e4925/Im%C3%A1genes_wiki/Inf.png)
+_Ilustración 3: Código._
 
-![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/d92b48afa3857f3573fc70ce0439dbc30cda9ff0/Carpeta%20de%20im%C3%A1genes/formularioLogin.png)
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/0140a0625e2f20857077683a00c672352c0e4925/Im%C3%A1genes_wiki/Regis.png)
 
-_Ilustración 4: Formulario del login._
-
-![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/35fc9a5ebbb3c96b56a5b49df4c37290700716dc/Carpeta%20de%20im%C3%A1genes/C%C3%B3digoRegistro.png)
-
-_Ilustración 5: Código del registro._
-
-![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/35fc9a5ebbb3c96b56a5b49df4c37290700716dc/Carpeta%20de%20im%C3%A1genes/FormularioRegistro.png)
-
-_Ilustración 6: Formulario del registro._
+_Ilustración 4: Código para registro._
 
 # PRUEBAS
 En esta imagen podemos observar que se creado la sección para los casos de uso sobre el login.
