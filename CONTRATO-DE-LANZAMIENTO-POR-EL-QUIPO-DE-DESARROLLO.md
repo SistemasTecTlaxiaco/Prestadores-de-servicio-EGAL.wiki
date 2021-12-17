@@ -4,16 +4,22 @@ Sistemas Tec Tlaxiaco (en adelante, EMPRESA DESARROLLADORA), con domicilio en Pr
 Y DE OTRA: 
 Alejandro Valle Acevedo (en adelante, CLIENTE), con domicilio conocido, 69800, de la Heroica Ciudad de Tlaxiaco, y en su nombre y representación Sr. Alejandro Valle Acevedo, actuando en calidad de Representante. 
 Los contratantes se reconocen recíprocamente, en el carácter en que intervienen, plena capacidad jurídica para contratar y en el caso de representar a terceros, cada uno de los intervinientes asegura que, el poder con el que actúa no ha sido revocado ni limitado, y que es bastante para obligar a sus representados en virtud de este CONTRATO DE DESARROLLO DE SOFTWARE y a tal objeto: 
+
+
 EXPONEN:
 I. Que EMPRESA DESARROLLADORA de conformidad con su objeto social, se dedica a la programación e integración de sistemas de software. 
 II. Que EMPRESA CLIENTE está interesada en contratar a EMPRESA DESARROLLADORA un sistema de software con los requisitos y estipulaciones acordados en este contrato. 
 III. Que, en base a lo anterior, ambas partes acuerdan la suscripción del presente contrato que se regirá de acuerdo con los siguientes: 
 
 PACTOS Y ESTIPULACIONES: 
+
 PRIMERA. - DEFINICIONES 
+
 Por mantenimiento correctivo se entiende en este contrato el definido en el estándar técnico de mantenimiento de software IEEE 1219-1998: “Modificaciones realizadas a un producto de software después de su entrega para corregir fallos descubiertos”. 
 Por mantenimiento adaptativo o perfectivo, en este contrato se entiende el así definido en el mismo estándar técnico de mantenimiento de software IEEE 1219-1998: “Modificaciones realizadas a un producto de software después de su entrega para adaptar su funcionamiento a nuevas condiciones del entorno de operación, o para ampliar o modificar su funcionamiento”. 
+
 SEGUNDA. - OBJETO 
+
 El objeto del presente contrato es el desarrollo por parte de EMPRESA DESARROLLADORA del sistema de software del proyecto denominado Prestadores de Servicios EGAL. 
 TERCERA. - CICLO DE DESARROLLO 
 La construcción del sistema de software objeto de este contrato se llevará a cabo de forma iterativa e incremental, de forma que EMPRESA DESARROLLADORA ejecutará ciclos de programación sucesivos, y al final de cada uno entregará según las estipulaciones del apartado CUARTO la parte desarrollada. 
@@ -27,6 +33,7 @@ e) Condiciones de penalización o garantía que pudieran resultar aplicables por
 f) Cuando proceda, indicación de si se trata de la última fase de desarrollo prevista por EMPRESA CLIENTE, y que, por tanto, tras su entrega y validación según Las estipulaciones CUARTA Y QUINTA de este contrato, se dará fin al mismo. 
 
 CUARTA. - ENTREGA DE LOS PRODUCTOS DE SOFTWARE. 
+
 Al final de cada iteración o ciclo de programación EMPRESA DESARROLLADORA procederá a la entrega del sistema. 
 A los efectos y finalidad de este contrato, por entrega se entiende: 
 a) Integración e instalación en estado de funcionamiento correcto, por parte de EMPRESA DESARROLLADORA del software desarrollado, sobre los equipos de hardware de producción, que para tal fin EMPRESA CLIENTE tendrá disponibles y accesibles telemática y físicamente para el personal técnico de EMPRESA DESARROLLADORA. 
