@@ -17,6 +17,5 @@ Todo aquel que ha programado sabe que el software puede ser más o menos complej
 
 Ahora bien, la complejidad debida al problema que el software pretende resolver no se podrá reducir. Sin embargo, la complejidad asociada con una implementación particular si se puede analizar y aun reducir.
 Una manera de medir la complejidad del software es el uso de la métrica conocida como “complejidad ciclomática”, propuesta por McCabe y desarrollada a lo largo de los años.
-La complejidad ciclomática se calcula a través de un grafo de control del software bajo análisis y mide, a grandes rasgos, el número de caminos independientes que pueden ocurrir en la ejecución, entre el inicio y fin del software.
-A partir de un grafo de control G= (N, V), donde N es un conjunto de nodos y V un conjunto de arcos entre los nodos, se calcula la complejidad ciclomática.
+La complejidad ciclomática se calcula a través de un grafo de control del software bajo análisis y mide, a grandes rasgos, el número de caminos independientes que pueden ocurrir en la ejecución, entre el inicio y fin del software. A partir de un grafo de control G= (N, V), donde N es un conjunto de nodos y V un conjunto de arcos entre los nodos, se calcula la complejidad ciclomática.
 Sea a: número de arcos y n: número de nodos; entonces la complejidad ciclomática o número ciclomático se define como: 𝑣(𝐺)=𝑎−𝑛+2
