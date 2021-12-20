@@ -6,6 +6,6 @@ En Scrum se van realizando entregas regulares y parciales del trabajo final, de 
 
 Tablero de Kanban
 El tablero de tareas scrum (o scrum board) es una herramienta indispensable para el óptimo desarrollo de esta metodología ágil. Gracias al tablero scrum podrás monitorizar la actividad individual y colectiva del equipo.
-https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/16851ae806d39b2d5b63d9bfe6d037e76571f49c/Im%C3%A1genes_wiki/Captura%20de%20pantalla%20(41).png
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/16851ae806d39b2d5b63d9bfe6d037e76571f49c/Im%C3%A1genes_wiki/Captura%20de%20pantalla%20(41).png)
 
-https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/16851ae806d39b2d5b63d9bfe6d037e76571f49c/Im%C3%A1genes_wiki/Captura%20de%20pantalla%20(43).png
+![](https://github.com/SistemasTecTlaxiaco/Prestadores-de-servicio-EGAL/blob/16851ae806d39b2d5b63d9bfe6d037e76571f49c/Im%C3%A1genes_wiki/Captura%20de%20pantalla%20(43).png)
